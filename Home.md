@@ -1,1 +1,1 @@
-Welcome to the team10_hgd wiki!
+Welcome to the Wiki for Team 10's game, Try And Stop Me!

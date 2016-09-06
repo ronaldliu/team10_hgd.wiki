@@ -10,8 +10,8 @@ Open the folder that you cloned
 - Unity might have to create somethings
 
 Development Workflow
-1. Find task to do
 
+1. Find task to do
 2. Create an issue for the task (Title, Short Description, Assign it to yourself)
 3. Make sure you are on master on your machine. (git checkout master)
 4. Make sure master is up to date. (git fetch origin -> git merge origin/master)

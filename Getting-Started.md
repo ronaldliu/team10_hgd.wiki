@@ -3,6 +3,7 @@ To setup the project:
 Make sure your current version of Unity is 5.4.0f3
 
 Fork this repo
+
 Clone the forked repository into whatever you use for your Unity Project folder
 Add the remotes for your fork.
 - git remote add (your_name) https://github.com/(your git username)/team10_hgd.git

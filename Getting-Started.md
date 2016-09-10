@@ -42,20 +42,18 @@ IMPORTANT: Try to make sure that 2 people are not working on the same thing at t
 **MTU+ronaldl@Fallout MINGW64 ~/Unity_Proj/team10_hgd (anotha_test|REBASE 1/1)** This means conflict
 6. Now you need to resolve the conflicts! Wooo!
 7. To check what needs to be changed, a helpful command is **git diff**
+
 $ git diff
- -Helpful link to viewing tasks: https://docs.google.com/a/mtu.edu/document/d/1DmAXAfw8Nk63EE5v9TiVeZPFAVkVcZqGPAvZAaGuNXM/edit?usp=sharing
 
 **++<<<<<<< 5da6a18822cf2731d879ac63470317a59b96e930** (This is what your head is at)
 
- +Helpful link to viewing tasks: https://docs.google.com/a/mtu.edu/document/d/1DmAXAfw8Nk63EE5v9TiVeZPFAVkVcZqGPAvZAaGuNXM/edit?usp=sharing
- +
- +A test...
-- Another another one...
-++Another another one...
+ ++ A conflict
 
-**++=======** (Divider)
+ ++ Changes in master
 
-++Helpful link to viewing tasks: https://docs.google.com/a/mtu.edu/document/d/1DmAXAfw8Nk63EE5v9TiVeZPFAVkVcZqGPAvZAaGuNXM/edit?usp=sharing
+**++======= (Divider)**
+
+ ++ A conflict
 
 **++>>>>>>> And another one** (Your current branch changes are above this ^^^^)
 

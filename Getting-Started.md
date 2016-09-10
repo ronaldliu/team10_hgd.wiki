@@ -29,6 +29,7 @@ Development Workflow
 8. git add -A
 9. git commit -m "(insert message here)"
 10. git push (name of your remote) (name of branch)
-11. Go into GitHub -> Pull-Request -> Create a Pull-Request
+11. Go into GitHub -> Pull-Request -> Create a Pull-Request **OR** Do it from the branch menu
+
 
 IMPORTANT: Try to make sure that 2 people are not working on the same thing at the same time

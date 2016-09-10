@@ -9,7 +9,8 @@ Make sure your current version of Unity is atleast 5.4.0f3
 2. Fork the GitHub Repository so you have a personal copy
 3. Clone your forked repo: git clone https://github.com/(your username)/team10_hgd.git
 4. Once you have it cloned, Navigate into folder that was created (should be team10_hgd): 
-* git remote add https://github.com/(your username)/team10_hgd.git
+* git remote add (your username) https://github.com/(your username)/team10_hgd.git
+* git remote set-url origin https://github.com/ronaldliu/team10_hgd.git
 
 Open Unity
 Open the folder that you cloned

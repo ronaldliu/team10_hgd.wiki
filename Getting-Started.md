@@ -44,14 +44,19 @@ IMPORTANT: Try to make sure that 2 people are not working on the same thing at t
 7. To check what needs to be changed, a helpful command is **git diff**
 $ git diff
  -Helpful link to viewing tasks: https://docs.google.com/a/mtu.edu/document/d/1DmAXAfw8Nk63EE5v9TiVeZPFAVkVcZqGPAvZAaGuNXM/edit?usp=sharing
+
 **++<<<<<<< 5da6a18822cf2731d879ac63470317a59b96e930** (This is what your head is at)
+
  +Helpful link to viewing tasks: https://docs.google.com/a/mtu.edu/document/d/1DmAXAfw8Nk63EE5v9TiVeZPFAVkVcZqGPAvZAaGuNXM/edit?usp=sharing
  +
  +A test...
 - Another another one...
 ++Another another one...
+
 **++=======** (Divider)
+
 ++Helpful link to viewing tasks: https://docs.google.com/a/mtu.edu/document/d/1DmAXAfw8Nk63EE5v9TiVeZPFAVkVcZqGPAvZAaGuNXM/edit?usp=sharing
+
 **++>>>>>>> And another one** (Your current branch changes are above this ^^^^)
 
 8. Go into the file(s) and resolve conflicts. **YOU MAY NEED TO CONTACT WHOEVER ELSE TO RESOLVE THE CONFLICT**

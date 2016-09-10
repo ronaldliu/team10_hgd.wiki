@@ -11,13 +11,12 @@ Make sure your current version of Unity is atleast 5.4.0f3
 4. Once you have it cloned, Navigate into folder that was created (should be team10_hgd): 
 * git remote add (your username) **ht<span>tps://github.com/(your username)/team10_hgd.git**
 * git remote set-url origin **ht<span>tps://github.com/ronaldliu/team10_hgd.git**
-
-Open Unity
-Open the folder that you cloned
+5. Open Unity
+6. Open the folder that you cloned
 - There you go you should have everything setup
 - Unity might have to create somethings
 
-Development Workflow
+##Development Workflow
 
 1. Find task to do
 2. Create an issue for the task (Title, Short Description, Assign it to yourself)

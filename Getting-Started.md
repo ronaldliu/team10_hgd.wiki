@@ -1,5 +1,7 @@
 # To setup the project:
 
+### Any questions just ask me in either Slack or in person
+
 Make sure your current version of Unity is atleast 5.4.0f3
 
 ## Steps to get the project on your machine

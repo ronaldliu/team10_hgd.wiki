@@ -1,12 +1,15 @@
-To setup the project:
+# To setup the project:
 
-Make sure your current version of Unity is 5.4.0f3
+Make sure your current version of Unity is atleast 5.4.0f3
 
-Fork this repo
+## Steps to get the project on your machine
 
-Clone the forked repository into whatever you use for your Unity Project folder
-Add the remotes for your fork.
-- git remote add (your_name) https://github.com/(your git username)/team10_hgd.git
+0. Get GitBash if you do not have it on **Windows**
+1. Navigate/Create the folder that you want to hold your Unity Projects
+2. Fork the GitHub Repository so you have a personal copy
+3. Clone your forked repo: git clone https://github.com/(your username)/team10_hgd.git
+4. Once you have it cloned, Navigate into folder that was created (should be team10_hgd): 
+* git remote add https://github.com/(your username)/team10_hgd.git
 
 Open Unity
 Open the folder that you cloned
@@ -24,6 +27,7 @@ Development Workflow
 7. When done...
 8. git add -A
 9. git commit -m "(insert message here)"
-10. git push origin master
+10. git push (name of your remote) (name of branch)
+11. Go into GitHub -> Pull-Request -> Create a Pull-Request
 
 IMPORTANT: Try to make sure that 2 people are not working on the same thing at the same time

@@ -8,7 +8,7 @@
 6. Now you need to resolve the conflicts! Wooo!
 7. To check what needs to be changed, a helpful command is **git diff**
 
-####NOTE: Sometimes there is a conflict, but that doesn't mean you need to remove anything they might both be right and have things you need.
+####NOTE: Sometimes there is a conflict but that doesn't mean you need to remove anything. They might both have relevant data that you need.  Use proper judgement when removing things.
 
 ```
 $ git diff

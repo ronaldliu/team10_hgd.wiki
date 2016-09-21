@@ -8,6 +8,7 @@
 6. Now you need to resolve the conflicts! Wooo!
 7. To check what needs to be changed, a helpful command is **git diff**
 
+'''
 $ git diff
 
 **++<<<<<<< 5da6a18822cf2731d879ac63470317a59b96e930** (This is what your head is at)
@@ -21,6 +22,7 @@ $ git diff
  ++ A conflict
 
 **++>>>>>>> And another one** (Your current branch changes are above this ^^^^)
+'''
 
 8. Go into the file(s) and resolve conflicts. **YOU MAY NEED TO CONTACT WHOEVER ELSE TO RESOLVE THE CONFLICT**
 9. All conflicts resolved.  The code should not have anymore of Git's "garbage".

@@ -11,17 +11,17 @@
 ```
 $ git diff
 
-**++<<<<<<< 5da6a18822cf2731d879ac63470317a59b96e930** (This is what your head is at)
+**++<<<<<<< 5da6a18822cf2731d879ac63470317a59b96e930 (This is what your head is at)
 
  ++ A conflict
 
  ++ Changes in master
 
-**++======= (Divider)**
+**++======= (Divider) ^^^ Changes in the Repo | vvv Your Changes
 
  ++ A conflict
 
-**++>>>>>>> And another one** (Your current branch changes are above this ^^^^)
+**++>>>>>>> And another one (Your current branch changes are above this ^^^^)
 ```
 
 8. Go into the file(s) and resolve conflicts. **YOU MAY NEED TO CONTACT WHOEVER ELSE TO RESOLVE THE CONFLICT**

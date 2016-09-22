@@ -1,8 +1,9 @@
 ##Handling Merge conflicts
 
 ####Important!!!
-#####Do not modify the main scene for the game unless the task specifically says to.
-#####If you do accidentally end up modifying a scene then check it out using - git checkout (Path to file)
+Do not modify the main scene for the game unless the task specifically says to.
+If you do accidentally end up modifying a scene then check it out using - git checkout (Path to file)
+####Important!!!
 
 1. So your pull-request has a merge conflict
 2. Navigate to the branch your merge conflict

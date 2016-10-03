@@ -1,7 +1,7 @@
 # To setup the project:
 
 ### Any questions just ask me in either Slack or in person
-###!!!Try not to add "Scenes" to your commit unless told to do so!!!
+###!!!Try not to add "Scenes" to your commit unless it is your own development scene!!!
 
 Make sure your current version of Unity is atleast 5.4.0f3
 

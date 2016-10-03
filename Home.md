@@ -3,7 +3,7 @@
 ### Any questions just ask me in either Slack or in person
 ###!!!Try not to add "Scenes" to your commit unless it is your own development scene!!!
 ####If you do find scenes that you do not want to have edited.
-##### git checkout 'path to file'
+**git checkout 'path to file'**
 
 Make sure your current version of Unity is atleast 5.4.0f3
 

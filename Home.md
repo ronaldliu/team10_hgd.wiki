@@ -29,7 +29,7 @@ Make sure your current version of Unity is atleast 5.4.0f3
 4. Make sure master is up to date. (**git fetch origin** -> **git merge origin/master**)
 5. Create a branch for your issue. (**git checkout -b (name of issue)**)
 6. Do work...
-7. When done...
+7. When done... **OR if checkpoint, just don't merge**
 8. **git add -A**
 9. **git commit -m "(insert message here)"**
 10. **git push (name of your remote) (name of branch)**

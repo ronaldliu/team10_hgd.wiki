@@ -6,7 +6,8 @@ git branch
 git status
 ### A history of your commits
 git log
-### Unstage a commit ("reverts" a commit so that you can unstage certain files that you do not want)
+### Unstage a commit 
+*"reverts" a commit so that you can unstage certain files that you do not want
 git reset --soft HEAD^
 ### Uncheck **all** files for committing *useful for resetting your branch to head
 git checkout .

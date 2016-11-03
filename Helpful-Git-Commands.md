@@ -8,6 +8,7 @@ git status
 git log
 ### Unstage changes to files since HEAD
 - **reverts a commit softly (keeps your changes) so that you can unstage certain files that you do not want**
+
 git reset --soft HEAD^
 ### Reset your branch to HEAD (a meaner version of git reset --soft)
 git reset --hard (does not keep your changes)

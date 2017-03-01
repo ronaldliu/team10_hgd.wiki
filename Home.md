@@ -10,7 +10,7 @@
 4. Once you have it cloned, Navigate into folder that was created (should be team10_hgd): 
 * git remote add (your username) **ht<span>tps://github.com/(your username)/team10_hgd.git**
 * git remote set-url origin **ht<span>tps://github.com/ronaldliu/team10_hgd.git**
-5. Open IntelliJ
+5. Open Unity
 6. Open the folder that you cloned
 - There you go you should have everything setup
 - Unity might have to create somethings

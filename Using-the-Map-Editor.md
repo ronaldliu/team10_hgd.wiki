@@ -31,4 +31,8 @@ Click "Meme" to see the secret meme.
 When you're all finished creating your map, click the "Save [name] as Prefab" button near the top.  
 ![](http://i.imgur.com/3wD4TzB.png)  
 This will save your map as a prefab in the map directory, automatically adding it to the random map rotation.  
-Have fun!
+Have fun!  
+
+##
+Map Editor by [jessejm](https://github.com/jessejm)  
+Up to date with commit [3cd5029](https://github.com/ronaldliu/team10_hgd/commit/3cd5029)

@@ -17,7 +17,11 @@ If a map doesn't already exist, simply type in a name and click "Generate Map". 
 At the top of the editor, you can adjust the name of your map, the time the Player gets to complete it, the amount of money the Creator can spend, the start location and End Flag location using the respective fields.  
 ![](http://i.imgur.com/jLp5Agk.png)  
 You can also move the start/end locations by dragging the "StartLocation" (represented as a green star) and "EndFlag" objects around in the Scene view.  
-![](http://i.imgur.com/VTy97E9.png)
+![](http://i.imgur.com/VTy97E9.png)  
+To give your map a dynamic background, use the three color pickers show below.  
+![](http://i.imgur.com/XMxdEAy.png)  
+Background sets the solid background color for the level. Particle Colors 1 and 2 specify the colors of the dynamic particles that populate on top of the background (see the example below). If you do not want these to populate, simply set the alpha values of these colors to zero.  
+![](http://i.imgur.com/5fwakak.png)  
 ### Platforms, Power-Ups, and Weapons
 To add platforms, power-ups, and weapons into the level, simply click and drag the respective boxes from the editor onto the Scene view.  
 ![](http://i.imgur.com/BBOAft5.png)  
